@@ -14,5 +14,7 @@ public class BorrarFichero {
             System.out.println("El fichero no existe en: " + fichero.getAbsolutePath());
         }
     }
+//notacion sin mas para comprobar cambios
+
 
 }
